@@ -1,0 +1,6 @@
+# Add your competitor URLs here — one per line
+# Lines starting with # are ignored
+# Example:
+# https://monday.com/blog/project-management/
+# https://www.smartsheet.com/s/project-management?s=1&c=3021&m=3000&fts=dg-pm-gs-us-scale-conv-generic&&utm_source=google&utm_medium=paid-search&utm_campaign=21645450198&utm_content=165456063334&utm_term=project%20management%20system&_bt=711722042124&_bk=project%20management%20system&_bm=b&_bn=g&_bg=165456063334&cq_src=google_ads&cq_cmp=21645450198&cq_con=165456063334&cq_term=project%20management%20system&cq_med=&cq_plac=&cq_net=g&gad_source=1&gad_campaignid=21645450198&gbraid=0AAAAA9sUkmmJdMA4e8dUSnJm1k4BGeQEl&gclid=CjwKCAiAh5XNBhAAEiwA_Bu8FTkEv8zsrvxYIsOkGZKHz9EGIXlzGcmH4H_Eo6BKNuVjyOtg-hW00RoCIGkQAvD_BwE
+
